@@ -2,15 +2,15 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  backgroud: #fffbe6;
-  color: #333;
+  backgroud: #FFFFE0;
+  color: #FFF8DC;
   text-aling: center;
 }
 
 header {
-  background: #f4d03f;
+  background: #FFFFE0;
   padding: 20px;
-  color: #333;
+  color: #FFF8DC;
 }
 
 h1 {
@@ -23,7 +23,7 @@ main {
 }
 
 button {
-  background: #f39c12;
+  background: #FFFFE0;
   color: white;
   border: none;
   padding: 15px 25px;
@@ -34,7 +34,7 @@ button {
 }
 
 button:hover {
-  background: #e67e22;
+  background: #FFFFE0;
 }
 
 #mensagem {
@@ -45,7 +45,7 @@ button:hover {
 }
 
 footer {
-  background: #f4d03f;
+  background: #FFFFE0;
   padding: 10px;
   margin-top: 30px;
 }
