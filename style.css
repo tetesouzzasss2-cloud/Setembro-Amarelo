@@ -2,13 +2,13 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  backgroud: #FFFFE0;
+  backgroud: #F0E68C;
   color: #000000;
   text-aling: center;
 }
 
 header {
-  background: #FFFFE0;
+  background: #F0E68C;
   padding: 20px;
   color: #000000;
 }
@@ -23,7 +23,7 @@ main {
 }
 
 button {
-  background: #FFFFE0;
+  background: #F0E68C;
   color: white;
   border: none;
   padding: 15px 25px;
@@ -45,7 +45,7 @@ button:hover {
 }
 
 footer {
-  background: #FFFFE0;
+  background: #F0E68C;
   padding: 10px;
   margin-top: 30px;
 }
